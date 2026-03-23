@@ -1,0 +1,58 @@
+import { Container, Nav, Navbar, NavDropdown } from "react-bootstrap"
+import './Header.css'
+import { Link } from "react-router-dom";
+import { CiLogin } from "react-icons/ci";
+import { FaCartShopping } from "react-icons/fa6";
+import { GiRamProfile } from "react-icons/gi";
+import { useDispatch, useSelector } from "react-redux";
+import { userLogoutData } from "../redux/userSlice";
+import { toast } from "react-toastify";
+const Header = () => {
+  const { cartItems } = useSelector((state) => (state.productState));
+  const {isAuthenticated} = useSelector((state) => (state.userState));
+  const dispatch = useDispatch();
+  const handleLogout = () => {
+    dispatch(userLogoutData());
+    toast.success("loged out succesfuly")
+
+  }
+
+  return (
+    <Navbar expand="lg" className="bg_color">
+      <img style={{ width: "60px" }} src="/log.png" alt="bmw" />
+      <Container>
+        <Navbar.Brand className="text_color shopy" as={Link} to="/">SHOPPY</Navbar.Brand>
+        <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        <Navbar.Collapse id="basic-navbar-nav">
+          <Nav className="me-auto">
+            <Nav.Link className="text_coloor fw-bold" as={Link} to="/">Home</Nav.Link>
+            <Nav.Link className="text_coloor fw-bold" as={Link} to="/about">About Us</Nav.Link>
+            <Nav.Link className="text_coloor fw-bold" as={Link} to="/products">Products</Nav.Link>
+          </Nav>
+          {
+            isAuthenticated ? (<Nav className="ms-auto">
+            
+            <Nav.Link className="text_coloor position-relative" as={Link} to="/cart" ><FaCartShopping />
+              <span className="span1">{cartItems.length}</span>
+            </Nav.Link>
+            {/* <Nav.Link className="text_coloor" href="#link">Address</Nav.Link>
+            <Nav.Link className="text_coloor" href="#link">Link</Nav.Link> */}
+            <NavDropdown className="d1 text_coloor ggg text-info" title={<GiRamProfile size={23}  />} id="basic-nav-dropdown">
+              <NavDropdown.Item className="d1" as={Link} to="/admin/add-product">Add Product</NavDropdown.Item>
+              <NavDropdown.Item className="d1" as={Link} to="/admin/list-product">
+               List Products
+              </NavDropdown.Item>
+              <NavDropdown.Item className="d1" as={Link} to="/admin/list-user">List User</NavDropdown.Item>
+              <NavDropdown.Divider />
+              <NavDropdown.Item className="d1" as={Link} to="/login" onClick={handleLogout}>
+                Logout
+              </NavDropdown.Item>
+            </NavDropdown>
+          </Nav>):(<Nav.Link className="text_coloor" as={Link} to="/login"><CiLogin size={23} /></Nav.Link>)
+          }
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
+  )
+}
+export default Header;

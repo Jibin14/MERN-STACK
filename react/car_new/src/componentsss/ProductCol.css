@@ -1,0 +1,35 @@
+.img1 {
+    background: rgb(0, 0, 0);
+    border: solid black 1px;
+    border-radius: 20px;
+    color: aliceblue;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.img :hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+}
+
+.img2 {
+    border-radius: 20px;
+    border: solid black 5px;
+    object-fit: fill;
+}
+
+.mmm {
+    display: flex;
+    justify-content: center;
+}
+
+.ccc {
+    background: rgba(255, 0, 0, 0.605);
+    border: solid black 2px;
+
+}
+
+:hover.ccc {
+    background: red;
+    border: solid black 1px;
+}

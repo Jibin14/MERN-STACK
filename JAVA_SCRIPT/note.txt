@@ -1,0 +1,79 @@
+Java Script notes
+------------------
+
+
+
+
+number, string, boolean, undefined, object, bigint - ES6, null, symbol - ES6 - unique
+
+camel case 
+optional chaining  --- ? 
+Nullish coalescing  --- ?? 
+Arrow fn - this keyword 
+DRY - 
+Callback fn 
+Higher order fn
+Anonymous fn
+Fn Expression, Fn Statement Vs Hoisting 
+IIF - Immediatly Invoked Fn
+Arrow Fn - 
+Rest parameter 
+Default parameter
+
+nodejs - js runtime env - 
+
+concatenation - 
+
+map - object vs map 
+set - 
+
+Math - 
+
+Number - 
+
+NaN - 
+
+string methods - 
+
+DOM - Document Object Model - CSSOM, Events - html event handling attributes, js eventListener
+
+
+callback cons - callback hell, pyramid of doom, inversion of control - async 
+
+promise - {state:'pending/fulfilled/rejected', result:'undefined/data/message'} - consumer methods - then catch 
+
+APIs - 
+
+fetch - promise - 
+
+template literal 
+
+OOPs - Object Oriented Programming - 
+
+Class - blueprint - properties & methods - ES6 
+
+Object - Instance of class 
+
+Constructor 
+
+Inheritance - super class / sub class 
+
+Hoisting - 
+
+Exception handling 
+
+spread operator 
+
+ Async and Await - 
+
+  strict mode
+
+  Closure
+
+Function Currying
+
+ function recursion 
+
+  destructuring
+
+   Module, Import, Export - ES module, Common Js

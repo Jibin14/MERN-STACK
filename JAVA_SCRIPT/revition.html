@@ -1,0 +1,265 @@
+<!-- // REVISION OF JAVA SCRIPT
+//-------------------------- -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h2 id="e1"></h2> -->
+     <form onsubmit="handleEvent(event)">
+        <label for="name">Enter the Name</label>
+        <input type="text" id="name" placeholder="enter your name">
+        <span id="nameError"></span><br>
+        <label for="Email">Enter the E-Mail</label>
+        <input type="email" id="Email" placeholder="enter your mail">
+        <span id="mailError"></span><br>
+        <label for="password">Enter the password</label>
+        <input type="password" id="password" placeholder="enter the password">
+        <span id="passError"></span><br>
+        <button type="submit">Register</button>
+
+     </form>
+
+
+
+
+
+
+    <script>
+        // let i=1;
+// let sum=0;
+// while(i<=10){
+//     sum=sum+i;
+//     i++;
+    
+// }
+// console.log(sum);
+
+
+
+
+//FIND THE SUM OF FIRST 10 EVEN NUMBERS??
+
+
+// let n=1;
+// let sum=0;
+// while(n<=10){
+//     if(n%2===0){
+//         sum=sum+n;
+        
+//     }
+//     n++;   
+// }
+// console.log(sum);
+
+
+
+
+//FIND THE SUM OF FIRST 10 ODD NUMBERS??
+
+
+// let i=1;
+// let sum=0;
+// while(i<=10){
+//     if(i%2 != 0){
+//         sum=sum+i;
+//     }
+//     i++;
+// }
+// console.log(sum);
+
+
+//FIND THE MULTIPLICATION OF GIVEN NUMBER??
+
+
+// let n=Number(prompt("Enter a number"));
+// let result='';
+// for(i=0;i<=10;i++){
+//     result=i*n;
+//     console.log(result);
+
+// }
+
+//FIND THE SUM OF THE FACTORIAL OF THE GIVEN NUMBER??
+
+
+// let n=Number(prompt("Enter a number"));
+// let sum=0;
+// if(n<=0){
+//     console.log(`${n} is not an integer number`);
+
+// }
+// else{
+//     for(i=n;i<=n;i++){
+//         sum=n*i;
+//     }
+//     console.log(sum);
+    
+// }
+
+
+//CREATE A CALCULATOR USING 'SWITCH CONTROL STATEMENT'
+
+
+// let n=Number(prompt('Enter the first number'));
+// let a=Number(prompt('enter the second number'));
+// let o=prompt('enter the operator (+,-,*,/)');
+// let result='';
+// switch(o){
+//     case '*':
+//         result=n*a;
+//         console.log(result);
+//         break;
+//     case '+':
+//         result=n+a;
+//         console.log(result);
+//         break;
+//     case '/':
+//         result=n/a;
+//         console.log(result);
+//         break;
+//     case '-':
+//         result=n-a;
+//         console.log(result);
+//         break;
+//     default:
+//         console.log("Invalid inputs");
+            
+            
+                
+//     }
+
+
+
+
+
+
+
+
+//DISCOUNT CALCULATOR BASED ON PURCHASE AMOUNT
+
+
+// let n=Number(prompt("enter a number"));
+// if(n<0){
+//     console.log('invalid inputs');
+//     }
+
+//     else if(n>=100){
+//     let disamount=20;
+//     let total=n-disamount;
+//     console.log(`your total after discount is ${total}`);
+    
+//     }
+//     else if(n>=50){
+//         let disamount=10;
+//         let total=n-disamount;
+//         console.log(`your total after discount is ${total}`);
+//     }
+//     else{
+//         console.log("sorry you don't have any discount");
+        
+
+//     }
+
+
+
+
+
+//FIND THE SQUARE ROOT OF 10 NUMBERS
+
+
+// let result="";
+// for(i=1;i<=10;i++){
+//     sum=i*i;
+//     result +=`the squre root of ${i} = ${sum} <br>`;
+    
+    
+// }
+// document.getElementById("e1").innerHTML=result;
+
+
+
+
+
+//FIND THE BIGGEST OF THE GIVEN 3 NUMBERS
+
+
+// let a=Number(prompt('enter the first number'));
+// let b=Number(prompt('enter the second number'));
+// let c=Number(prompt('enter the third number'));
+// if(a>b && a>c){
+//     console.log(`${a} is bigger`);
+    
+// }
+// else if(c>a && c>b){
+//     console.log(`${c} is the bigger`);
+    
+// }
+// else{
+//     console.log(`${b} is bigger`);
+    
+// }
+
+
+
+
+//FIND THE NUMBER IS POSITIVE,NEGATIVE OR ZERO
+
+
+// let n=Number(prompt("enter a number "));
+// if(n>0){
+//     console.log(`${n} is positive`);
+    
+// }
+// else if(n<0){
+//     console.log(`${n} is negative`);
+    
+// }
+// else{
+//     console.log(`${n} is zero`);
+    
+// }
+
+
+
+//CREATE A FORM USING JAVA SCRIPT
+
+
+function handleEvent(e){
+    e.preventDefault();
+    let name=document.getElementById("name");
+    let nameError=document.getElementById("nameError");
+    if(name.value.length<1){
+        nameError.textContent="* enter the name";
+        nameError.style.color="red"
+
+    };
+     let Email=document.getElementById("Email");
+    let emailError=document.getElementById("mailError");
+    if(Email.value.length<1){
+        emailError.textContent="* enter the email";
+        emailError.style.color="red"
+
+    };
+     let password=document.getElementById("password");
+    let passError=document.getElementById("passError");
+    if(name.value.length<1){
+        passError.textContent="* enter the passwor";
+        passError.style.color="red"
+
+    }
+}
+
+
+
+    </script>
+    
+</body>
+</html>
+
+

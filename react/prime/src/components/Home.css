@@ -1,0 +1,677 @@
+.bbb {
+  padding-top: 80px;
+  min-height: 820px;
+  padding: 0%;
+}
+
+.hero-section {
+  display: flex;
+  background-color: black;
+  color: #fff;
+  min-height: 100vh;
+  /* margin-top: 80px; */
+}
+
+/* LEFT */
+.hero-left {
+  margin-top: 80px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 60px 40px;
+  margin-left: 30px;
+}
+
+.pr1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.pr2 {
+  font-size: 22px;
+  color: white;
+  font-weight: 480;
+}
+
+.pr3 {
+  /* gap: 80px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 70px;
+
+
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  /* ✅ stacks vertically */
+  align-items: center;
+  /* ✅ aligns to left */
+  gap: 20px;
+  width: 400px;
+
+
+  /* max-width: 400px; */
+}
+
+.hero-buttons button {
+  background: white;
+  border: 2px solid #fff;
+  color: black;
+  padding: 15px 30px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  width: 100%;
+  /* ✅ same width for all buttons */
+}
+
+.hero-buttons button:hover {
+  background: rgba(255, 255, 255, 0.616);
+  transform: translateY(-5px);
+}
+
+.hero-buttons span {
+  font-weight: 800;
+  font-size: 1rem;
+  color: #fff;
+  padding-left: 5px;
+
+}
+
+/* RIGHT - fills full height */
+.hero-right {
+  flex: 1;
+  position: relative;
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  /* ✅ fills the space without distortion */
+  position: absolute;
+  top: 80px;
+  left: 0;
+}
+
+.hero-right img {
+  box-shadow: -20px 0 40px rgba(0, 0, 0, 0.4);
+}
+
+
+
+/* Second container */
+
+.pr4 {
+  font-size: 50px;
+  font-weight: bold;
+  position: relative;
+  top: 0;
+  padding-top: 20px;
+}
+
+.pr5 {
+  font-size: 22px;
+  font-weight: 480;
+  position: relative;
+  top: 0;
+  padding-bottom: 20px;
+}
+
+/*------------> Third section */
+.subs-section {
+    display: flex;
+    align-items: flex-start;
+    background-color: black;
+    color: #fff;
+    padding: 80px 40px;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: 0;
+}
+
+/* LEFT */
+.subs-left {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subs-left h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.subs-left p {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* RIGHT */
+.subs-right {
+    flex: 1.5;
+    min-width: 250px;
+}
+
+.subs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.subs-card {
+    background: linear-gradient(135deg, #1a3a5c, #0d2240);
+    border-radius: 12px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    padding: 10px;
+}
+
+.subs-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Tablet (768px) */
+@media (max-width: 768px) {
+    .subs-section {
+        flex-direction: column;
+        padding: 50px 20px;
+        gap: 30px;
+        margin-top: 0;
+    }
+
+    .subs-left {
+        flex: 1;
+    }
+
+    .subs-right {
+        flex: 1;
+        width: 100%;
+    }
+
+    .subs-left h2 {
+        font-size: 1.8rem;
+    }
+
+    .subs-left p {
+        font-size: 0.95rem;
+    }
+
+    .subs-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .subs-card {
+        height: 120px;
+        font-size: 1rem;
+    }
+}
+
+/* Small Mobile (480px - 768px) */
+@media (max-width: 640px) {
+    .subs-section {
+        flex-direction: column;
+        padding: 40px 15px;
+        gap: 20px;
+        align-items: center;
+        margin-top: 0;
+    }
+
+    .subs-left h2 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .subs-left p {
+        font-size: 0.9rem;
+        text-align: center;
+    }
+
+    .subs-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .subs-card {
+        height: 70px;
+        font-size: 0.85rem;
+        border-radius: 8px;
+        padding: 10px;
+    }
+}
+
+/* Very Small Mobile (320px - 480px) */
+@media (max-width: 480px) {
+    .subs-section {
+        flex-direction: column;
+        padding: 35px 12px;
+        gap: 15px;
+        align-items: center;
+        margin-top: 0;
+    }
+
+    .subs-left {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+
+    .subs-right {
+        width: 100%;
+    }
+
+    .subs-left h2 {
+        font-size: 1.2rem;
+        text-align: center;
+        margin: 0;
+        line-height: 1.3;
+    }
+
+    .subs-left p {
+        font-size: 0.75rem;
+        text-align: center;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    .subs-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .subs-card {
+        height: 65px;
+        font-size: 0.75rem;
+        border-radius: 6px;
+        padding: 8px;
+    }
+}
+
+/* Extra Small (max 360px) */
+@media (max-width: 360px) {
+    .subs-section {
+        padding: 20px 10px;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .subs-left h2 {
+        font-size: 1rem;
+    }
+
+    .subs-left p {
+        font-size: 0.7rem;
+    }
+
+    .subs-grid {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        width: 100%;
+    }
+
+    .subs-card {
+        height: 60px;
+        font-size: 0.65rem;
+        border-radius: 4px;
+        padding: 6px;
+    }
+}
+
+
+/* Large Tablet (992px and below) */
+@media (max-width: 992px) {
+  .hero-section {
+    display: flex;
+    flex-direction: row;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .hero-left {
+    margin-top: 30px;
+    padding: 30px 20px;
+    gap: 15px;
+    margin-left: 0;
+    flex: 1;
+  }
+
+  .pr1 {
+    font-size: 36px;
+  }
+
+  .pr2 {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-buttons button {
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    height: auto;
+  }
+
+  .hero-right {
+    flex: 1;
+    height: 300px;
+    position: relative;
+  }
+
+  .pr4 {
+    font-size: 36px;
+    top: 0;
+    padding-top: 15px;
+  }
+
+  .pr5 {
+    font-size: 16px;
+    top: 0;
+    padding-bottom: 15px;
+  }
+}
+
+/* Tablet (768px) */
+@media (max-width: 768px) {
+  .hero-section {
+    display: flex;
+    flex-direction: row;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .hero-left {
+    margin-top: 20px;
+    padding: 25px 15px;
+    gap: 12px;
+    margin-left: 0;
+    flex: 1;
+  }
+
+  .pr1 {
+    font-size: 28px;
+  }
+
+  .pr2 {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .hero-buttons button {
+    font-size: 0.85rem;
+    padding: 10px 12px;
+    height: auto;
+  }
+
+  .hero-right {
+    flex: 1;
+    height: 250px;
+    position: relative;
+  }
+
+  .pr4 {
+    font-size: 28px;
+    top: 0;
+    padding-top: 15px;
+  }
+
+  .pr5 {
+    font-size: 14px;
+    top: 0;
+    padding-bottom: 15px;
+  }
+}
+
+/* Small Mobile Devices (320px - 480px) */
+@media (max-width: 480px) {
+  .bbb {
+    min-height: auto;
+    padding-top: 0;
+  }
+
+  .hero-section {
+    display: flex;
+    flex-direction: row;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .hero-left {
+    margin-top: 10px;
+    padding: 15px 10px;
+    gap: 10px;
+    align-items: flex-start;
+    text-align: left;
+    flex: 1;
+  }
+
+  .pr1 {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .pr2 {
+    font-size: 12px;
+    line-height: 1.3;
+  }
+
+  .pr3 {
+    height: auto;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    gap: 8px;
+    padding: 0;
+  }
+
+  .hero-buttons button {
+    font-size: 0.8rem;
+    padding: 8px 10px;
+    border-radius: 6px;
+  }
+
+  .hero-buttons span {
+    font-size: 0.75rem;
+    padding-left: 0;
+  }
+
+  .hero-right {
+    flex: 0.8;
+    height: 220px;
+    position: relative;
+  }
+
+  .hero-right img {
+    box-shadow: none;
+    top: 5px;
+  }
+
+  .pr4 {
+    font-size: 20px;
+    top: 0;
+    text-align: left;
+    padding-top: 10px;
+  }
+
+  .pr5 {
+    font-size: 12px;
+    top: 0;
+    padding-bottom: 10px;
+  }
+}
+
+/* Extra Small Devices (max 360px) */
+@media (max-width: 360px) {
+  .hero-left {
+    padding: 12px 8px;
+    gap: 8px;
+  }
+
+  .pr1 {
+    font-size: 19px;
+  }
+
+  .pr2 {
+    font-size: 11px;
+  }
+
+  .hero-buttons button {
+    font-size: 0.75rem;
+    padding: 7px 8px;
+  }
+
+  .hero-right {
+    height: 200px;
+  }
+
+  .pr4 {
+    font-size: 19px;
+    top: 0;
+    padding-top: 10px;
+  }
+
+  .pr5 {
+    font-size: 11px;
+    top: 0;
+    padding-bottom: 10px;
+  }
+}
+
+/* Tiny Devices (max 300px) */
+@media (max-width: 300px) {
+  .bbb {
+    min-height: auto;
+    padding-top: 0;
+  }
+
+  .hero-section {
+    display: flex;
+    flex-direction: row;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .hero-left {
+    margin-top: 5px;
+    padding: 10px 6px;
+    gap: 6px;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .pr1 {
+    font-size: 16px;
+    font-weight: bold;
+  }
+
+  .pr2 {
+    font-size: 10px;
+    line-height: 1.2;
+  }
+
+  .pr3 {
+    height: auto;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    gap: 6px;
+    padding: 0;
+  }
+
+  .hero-buttons button {
+    font-size: 0.7rem;
+    padding: 6px 8px;
+    border-radius: 4px;
+    height: auto;
+  }
+
+  .hero-buttons span {
+    font-size: 0.65rem;
+    padding-left: 0;
+  }
+
+  .hero-right {
+    flex: 0.7;
+    height: 180px;
+    position: relative;
+  }
+
+  .hero-right img {
+    box-shadow: none;
+    top: 3px;
+  }
+
+  .pr4 {
+    font-size: 15px;
+    top: 0;
+    text-align: left;
+    padding-top: 8px;
+  }
+
+  .pr5 {
+    font-size: 9px;
+    top: 0;
+    padding-bottom: 8px;
+  }
+
+  /* Subscription section for tiny screens */
+  .subs-section {
+    padding: 25px 10px;
+    gap: 12px;
+  }
+
+  .subs-left h2 {
+    font-size: 1rem;
+  }
+
+  .subs-left p {
+    font-size: 0.7rem;
+  }
+
+  .subs-grid {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .subs-card {
+    height: 60px;
+    font-size: 0.65rem;
+    border-radius: 4px;
+    padding: 6px;
+  }
+}

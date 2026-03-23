@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let price=Number(prompt("Enter your purchace amount"))
+        
+        if(price>=100)
+    {
+        dis=20;
+        disamount=price-dis;
+        console.log(disamount)
+
+    }
+    else if(price>=50)
+    {
+        dis=10;
+        disamount=price-dis;
+        console.log(disamount)
+    }
+    else if(price>=0){
+        dis=0;
+        console.log(" sorry you dont have any discount");
+
+
+    }
+    else{
+        console.log("Invalid input")
+    }
+    </script>
+</body>
+</html>

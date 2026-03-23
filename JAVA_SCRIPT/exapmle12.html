@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+    <script>
+    //     let age=18;
+    //    const promise = new Promise((resolve,reject)=>{
+    //     if(age>20){
+    //         resolve("access granted")
+
+    //     }
+    //     else{
+    //         reject("access denied")
+    //     }
+    // setTimeout(function(){
+    //     reject("access denid")
+    // },2000);
+        
+    //    })
+    
+    //    promise.then((res)=>console.log(res)).catch((err)=>console.log(err))
+    //    console.log(promise);
+
+
+
+    fetch("https://jsonplaceholder.typicode.com/users")
+    .then((res)=>res.json()
+.then((res)=>console.log(res)
+))
+.catch((err)=>err.json()
+.catch((err)=>console.log(err)
+))
+       
+    </script>
+    
+</body>
+</html>

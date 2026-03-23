@@ -1,0 +1,19 @@
+
+.im1{
+    
+    object-position: center;
+    width: 100%;
+    height: 650px;
+    border-radius: 20px;
+
+    
+}
+.c1{
+    width: 100%;
+    margin: auto;
+    height: 650px;
+    border: solid black 1px;
+    border-radius: 20px;
+    object-fit: fill;
+
+}

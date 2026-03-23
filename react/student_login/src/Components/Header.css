@@ -1,0 +1,300 @@
+.na1 {
+  background-color: black;
+  padding: 0.5rem 0;
+  width: 100%;
+}
+
+.na1 .container-fluid {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 0 10px;
+}
+.se1  {
+  width: 300px;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 8px 20px;
+  flex-shrink: 0;
+  border: solid 4px rgb(255, 167, 36);
+  background: whitesmoke;
+  
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar-nav .nav-link {
+  white-space: nowrap;
+  display: inline-block;
+  font-size: 15px;
+  color: #000 !important;
+}
+
+.navbar-toggler {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.dr1 {
+  background-color: rgb(255, 167, 36);
+  height: 40px;
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-left: auto;
+  padding-left: 10px;
+  gap: 10px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.dropdown-menu {
+  background-color: rgb(248, 221, 255);
+  top: 100% !important;
+  margin-top: 5px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.dr1 .dropdown-menu {
+  left: 50% !important;
+  transform: translateX(-50%);
+  right: auto !important;
+  top: 100% !important;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Align nav items to right at 992px and above */
+@media (min-width: 992px) {
+  .na1 .ms-auto {
+    margin-left: auto !important;
+  }
+}
+
+/* Tablet (769px to 991px) */
+@media (max-width: 991px) {
+  .se1 {
+    width: 250px;
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .dr1 {
+    width: 140px;
+    height: 36px;
+    font-size: 12px;
+    margin-left: auto;
+  }
+
+  .dr1 .dropdown-menu {
+    width: 160px;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 13px;
+  }
+
+  .navbar-collapse {
+    width: 100%;
+  }
+}
+
+/* Small tablet (481px to 768px) */
+@media (max-width: 768px) {
+  .na1 {
+    padding: 0.5rem 0;
+  }
+
+  .na1 .container-fluid {
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+  .se1 {
+    width: 180px;
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .navbar-toggler {
+    padding: 0.2rem 0.4rem;
+  }
+
+  .navbar-toggler .navbar-toggler-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    background-size: 100%;
+  }
+
+  .dr1 {
+    width: 110px;
+    height: 34px;
+    font-size: 11px;
+    padding-left: 8px;
+    gap: 5px;
+  }
+
+  .dr1 svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  .dr1 .dropdown-menu {
+    left: auto !important;
+    transform: none;
+    right: 0 !important;
+    width: 140px;
+    font-size: 10px;
+  }
+
+  .dr1 .dropdown-menu .dropdown-item {
+    padding: 0.4rem 0.6rem;
+    font-size: 10px;
+  }
+
+  .navbar-nav {
+    gap: 6px;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 12px;
+  }
+
+  .navbar-collapse {
+    width: 100%;
+  }
+}
+
+/* Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .na1 {
+    padding: 0.5rem 0;
+    height: 52px;
+  }
+
+  .na1 .container-fluid {
+    padding: 0 6px;
+    gap: 4px;
+  }
+
+  .se1 {
+    width: 120px;
+    font-size: 9px;
+    padding: 4px 8px;
+    order: 2;
+  }
+
+  .navbar-toggler {
+    order: 1;
+    padding: 0.15rem 0.3rem;
+    border: none;
+  }
+
+  .navbar-toggler .navbar-toggler-icon {
+    width: 1.2rem;
+    height: 1.2rem;
+    background-size: 100%;
+  }
+
+  .navbar-collapse {
+    width: 100%;
+    order: 5;
+  }
+
+  .dr1 {
+    width: 85px;
+    height: 30px;
+    font-size: 9px;
+    padding-left: 5px;
+    gap: 3px;
+    margin-left: 0;
+    order: 4;
+  }
+
+  .dr1 svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  .dr1 .dropdown-toggle {
+    display: none;
+  }
+
+  .dr1 .dropdown-menu {
+    left: auto !important;
+    transform: none;
+    right: -5px !important;
+    width: 120px;
+    font-size: 9px;
+    top: 100% !important;
+    margin-top: 3px;
+    min-width: 0;
+  }
+
+  .dr1 .dropdown-menu .dropdown-item {
+    padding: 0.3rem 0.5rem;
+    font-size: 8px;
+    white-space: normal;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 11px;
+    padding: 0.25rem 0.5rem;
+  }
+
+  .dropdown-menu {
+    font-size: 9px;
+    min-width: 0;
+  }
+
+  /* Make header full-width and fixed on small phones so the purple bar spans viewport */
+  .na1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1040;
+  }
+
+  /* Reserve space inside header for compact sidebar icon */
+  .na1 .container-fluid {
+    padding-left: 66px;
+  }
+}
+
+/* For very narrow phones ensure header spacing stays usable */
+@media (max-width: 350px) {
+  .na1 .container-fluid {
+    padding-left: 66px;
+    padding-right: 6px;
+  }
+}
